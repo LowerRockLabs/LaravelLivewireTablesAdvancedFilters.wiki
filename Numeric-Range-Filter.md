@@ -15,7 +15,8 @@ NumberRangeFilter::make('Age')
             'max' => 100
         ])
     ->filter(function (Builder $builder, array $numberRange) {
-            $builder->where('age', '>=', $numberRange['min'])->where('age', '<=', $numberRange['max']);
+            $builder->where('age', '>=', $numberRange['min'])
+               ->where('age', '<=', $numberRange['max']);
     }),
 ```
 
