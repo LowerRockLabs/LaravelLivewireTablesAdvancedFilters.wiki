@@ -32,7 +32,8 @@ Assuming that no modification has been made to the Configuration file
 ```php
 NumberRangeFilter::make('Win Percentage')
     ->filter(function (Builder $builder, array $numberRange) {
-            $builder->where('win_percentage', '>=', $numberRange['min'])->where('win_percentage', '<=', $numberRange['max']);
+            $builder->where('win_percentage', '>=', $numberRange['min'])
+               ->where('win_percentage', '<=', $numberRange['max']);
     }),
 ```
 
@@ -49,7 +50,8 @@ NumberRangeFilter::make('Age')
       'suffix' => ''
     ])
     ->filter(function (Builder $builder, array $numberRange) {
-            $builder->where('age', '>=', $numberRange['min'])->where('age', '<=', $numberRange['max']);
+            $builder->where('age', '>=', $numberRange['min'])
+               ->where('age', '<=', $numberRange['max']);
     }),
 ```
 
