@@ -1,6 +1,4 @@
 Filter with a configurable Minimum/Maximum value, provides two values to the filter() function
-![Number Range Filter](https://github.com/LowerRockLabs/LaravelLivewireTablesAdvancedFilters/blob/develop/docs/images/NumberRangeFilter.png)
-![Number Range Filter](https://github.com/LowerRockLabs/LaravelLivewireTablesAdvancedFilters/blob/develop/docs/images/NumberRangeFilter-Light.png)
 
 # To Use
 Include the class after your namespace declaration and standard Rappasoft filters
@@ -37,6 +35,7 @@ NumberRangeFilter::make('Win Percentage')
             $builder->where('win_percentage', '>=', $numberRange['min'])->where('win_percentage', '<=', $numberRange['max']);
     }),
 ```
+
 ![Default](https://github.com/LowerRockLabs/LaravelLivewireTablesAdvancedFilters/blob/develop/docs/images/numericRange/numericRange_Default.png)
 
 ## With Minimum & Maximum Values
@@ -53,4 +52,5 @@ NumberRangeFilter::make('Age')
             $builder->where('age', '>=', $numberRange['min'])->where('age', '<=', $numberRange['max']);
     }),
 ```
+
 ![With Min/Max Range](https://github.com/LowerRockLabs/LaravelLivewireTablesAdvancedFilters/blob/develop/docs/images/numericRange/numericRange_MinMaxRange_Suffix.png)
