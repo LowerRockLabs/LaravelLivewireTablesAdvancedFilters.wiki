@@ -1,0 +1,56 @@
+Filter with a configurable Minimum/Maximum value, provides two values to the filter() function
+![Number Range Filter](https://github.com/LowerRockLabs/LaravelLivewireTablesAdvancedFilters/blob/develop/docs/images/NumberRangeFilter.png)
+![Number Range Filter](https://github.com/LowerRockLabs/LaravelLivewireTablesAdvancedFilters/blob/develop/docs/images/NumberRangeFilter-Light.png)
+
+# To Use
+Include the class after your namespace declaration and standard Rappasoft filters
+```php
+use LowerRockLabs\LaravelLivewireTablesAdvancedFilters\NumberRangeFilter;
+```
+
+In the filters() function in your data table component:
+```php
+NumberRangeFilter::make('Age')
+    ->options(
+        [
+            'min' => 10,
+            'max' => 100
+        ])
+    ->filter(function (Builder $builder, array $numberRange) {
+            $builder->where('age', '>=', $numberRange['min'])->where('age', '<=', $numberRange['max']);
+    }),
+```
+
+### Dependencies
+This depends on custom CSS, which can be included in your component by using one of three "numberRange.cssInclude" configuration options below.
+1. Included within the blade, by setting numberRange.cssInclude to "inline" in the config file.
+2. Included from a minified file, this requires publishing the CSS files, and setting numberRange.cssInclude to "include"
+3. Included as part of your webpack/bundle, by setting numberRange.cssInclude to "none"
+
+# Examples
+
+## Basic
+Assuming that no modification has been made to the Configuration file
+```php
+NumberRangeFilter::make('Win Percentage')
+    ->filter(function (Builder $builder, array $numberRange) {
+            $builder->where('win_percentage', '>=', $numberRange['min'])->where('win_percentage', '<=', $numberRange['max']);
+    }),
+```
+![Default](https://github.com/LowerRockLabs/LaravelLivewireTablesAdvancedFilters/blob/develop/docs/images/numericRange/numericRange_Default.png)
+
+## With Minimum & Maximum Values
+This will restrict to only allow selection of a value between 21 and 120.
+
+```php
+NumberRangeFilter::make('Age')
+    ->config([
+      'minRange' => '21',
+      'maxRange' => '120',
+      'suffix' => ''
+    ])
+    ->filter(function (Builder $builder, array $numberRange) {
+            $builder->where('age', '>=', $numberRange['min'])->where('age', '<=', $numberRange['max']);
+    }),
+```
+![With Min/Max Range](https://github.com/LowerRockLabs/LaravelLivewireTablesAdvancedFilters/blob/develop/docs/images/numericRange/numericRange_MinMaxRange_Suffix.png)
