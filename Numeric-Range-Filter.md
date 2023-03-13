@@ -1,5 +1,7 @@
 Filter with a configurable Minimum/Maximum value, provides two values to the filter() function
 
+![NumberRangeFilter](https://user-images.githubusercontent.com/104938042/224857761-c06580c9-9357-4b45-a230-b5b0d5724473.gif)
+
 # To Use
 Include the class after your namespace declaration and standard Rappasoft filters
 ```php
