@@ -33,6 +33,12 @@ DateRangeFilter::make('Created Date')
     ->whereDate('created_at', '<=', $dateRange['maxDate']);
 }),
 ```
+
+### Dependencies
+This utilises the Flatpickr library.
+
+There are several options for utilising the Flatpickr library!
+
 #### Option 1 - NPM
 Install flatpickr
 ```terminal
