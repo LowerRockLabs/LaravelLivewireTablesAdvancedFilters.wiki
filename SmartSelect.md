@@ -1,7 +1,6 @@
-## SmartSelect Filter
 A Select2 style Filter built in AlpineJS.  This takes a list of potential options, and allows the end-user to filter them on-the-fly, and select appropriate values. 
 
-
+# Usage
 Include the class after your namespace declaration
 ```php
 use LowerRockLabs\LaravelLivewireTablesAdvancedFilters\SmartSelectFilter;
@@ -36,7 +35,7 @@ To use the standard approach for the PopOver for Currently Selected Items, you s
 
 If you would prefer to utilise an on-the-fly Alpine lookup for the name, then you should set *popoverMethod* in the configuration to lookup
 
-### Configuration options
+# Configuration options
 The below can either be set in the configuration file, or specified per-filter by passing an array into the config() method of the filter. You can set as many or as few configuration options as you like, the remainder will be set to the default from the configuration file.
 
 
@@ -68,5 +67,5 @@ The below can either be set in the configuration file, or specified per-filter b
 ],
 ```
 
-### Dependencies
+# Dependencies
 This uses AlpineJS.  There are no other dependencies.
