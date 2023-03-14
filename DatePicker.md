@@ -1,0 +1,64 @@
+### Date Picker Filter
+Flatpickr Filter with a configurable Minimum/Maximum value, provides one values to the filter() function
+![Date Picker Filter](https://github.com/LowerRockLabs/LaravelLivewireTablesAdvancedFilters/blob/develop/docs/images/DatePicker-DateOnly.png)
+![Date Picker Filter](https://github.com/LowerRockLabs/LaravelLivewireTablesAdvancedFilters/blob/develop/docs/images/DatePicker-Time.png)
+![Date Picker Filter](https://github.com/LowerRockLabs/LaravelLivewireTablesAdvancedFilters/blob/develop/docs/images/DatePicker-TimeSelected.png)
+
+Include the class after your namespace declaration
+```php
+use LowerRockLabs\LaravelLivewireTablesAdvancedFilters\DatePickerFilter;
+```
+
+In the filters() function in your data table component:
+```php
+DatePickerFilter::make('Created Date')
+->filter(function (Builder $builder, string $date) {
+    $builder->where('created_at', '>=', $date);
+}),
+```
+
+#### Configuration Options
+Sensible defaults can be set within the configuration file.  However, the following variables can be set on a per-filter basis. You can set as many or as few configuration options as you like, the remainder will be set to the default from the configuration file.
+
+```php
+DatePickerFilter::make('Created Date')
+->config([
+    'altFormat' => 'F j, Y', // The date format to be displayed once a date is selected
+    'ariaDateFormat' => 'F j, Y', // The date format to be displayed for screen-readers
+    'dateFormat' => 'Y-m-d', // The date format to be returned for use in the filter
+    'timeEnabled' => false, // Enable time selection
+    'allowInput' => true, // Allow/disallow manual input into the text field
+    'earliestDate' => '2022-01-01', // The earliest date permitted, this is not required
+    'latestDate' => date('Y-m-d') // The latest date permitted, this is not required
+])
+->filter(function (Builder $builder, string $date) {
+    $builder->where('created_at', '>=', $date);
+}),
+
+```
+### Dependencies
+This utilises the Flatpickr library.
+
+There are several options for utilising the Flatpickr library!
+
+#### NPM
+Install flatpickr
+```terminal
+npm i flatpickr --save
+```
+
+Import flatpickr into your project's app.js
+```js
+import flatpickr from "flatpickr";
+```
+
+#### Including in the Views
+Globally via the configuration file
+```php
+        // Set to true if you need to include the Flatpickr JS
+        'publishFlatpickrJS' => false,
+        // Set to true if you need to include the Flatpickr CSS
+        'publishFlatpickrCSS' => false,
+```
+You can also set this at run-time via the config() option
+
