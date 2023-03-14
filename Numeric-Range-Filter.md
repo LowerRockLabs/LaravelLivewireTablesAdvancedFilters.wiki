@@ -1,6 +1,6 @@
 Filter with a configurable Minimum/Maximum value, provides two values to the filter() function
 
-# To Use
+# Usage
 Include the class after your namespace declaration and standard Rappasoft filters
 ```php
 use LowerRockLabs\LaravelLivewireTablesAdvancedFilters\NumberRangeFilter;
@@ -20,7 +20,7 @@ NumberRangeFilter::make('Age')
     }),
 ```
 
-### Dependencies
+# Dependencies
 This depends on custom CSS, which can be included in your component by using one of three "numberRange.cssInclude" configuration options below.
 1. Included within the blade, by setting numberRange.cssInclude to "inline" in the config file.
 2. Included from a minified file, this requires publishing the CSS files, and setting numberRange.cssInclude to "include"
