@@ -57,7 +57,7 @@ Ensure that the publishFlatpickrJS and publishFlatpickrCSS are both set to false
         'publishFlatpickrCSS' => false,
 ```
 
-## Option 2 - Including in the Views
+## Option 2 - Including Inline
 Ensure that the publishFlatpickrJS and publishFlatpickrCSS are both set to true in the config file.
 ```php
         // Set to true if you need to include the Flatpickr JS
@@ -66,7 +66,7 @@ Ensure that the publishFlatpickrJS and publishFlatpickrCSS are both set to true 
         'publishFlatpickrCSS' => true,
 ```
 
-## Option 3 - Including in your template
+## Option 3 - In your template
 Ensure that the publishFlatpickrJS and publishFlatpickrCSS are both set to false in the config file.
 ```php
         // Set to true if you need to include the Flatpickr JS
