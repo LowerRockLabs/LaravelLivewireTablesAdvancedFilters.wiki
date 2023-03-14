@@ -1,4 +1,4 @@
-### Date Range Filter
+# Date Range Filter
 Flatpickr Filter with a configurable Minimum/Maximum value, provides two values to the filter() function () in the form of an array.
 ![Date Range Filter](https://github.com/LowerRockLabs/LaravelLivewireTablesAdvancedFilters/blob/develop/docs/images/DateRange-Single.png)
 ![Date Range Filter](https://github.com/LowerRockLabs/LaravelLivewireTablesAdvancedFilters/blob/develop/docs/images/DateRange-RangeSelected.png)
@@ -16,7 +16,7 @@ DateRangeFilter::make('Created Date')
 }),
 ```
 
-#### Configuration Options
+## Configuration Options
 Sensible defaults can be set within the configuration file.  However, the following variables can be set on a per-filter basis.  You can set as many or as few configuration options as you like, the remainder will be set to the default from the configuration file.
 
 ```php
@@ -34,12 +34,12 @@ DateRangeFilter::make('Created Date')
 }),
 ```
 
-### Dependencies
+## Dependencies
 This utilises the Flatpickr library.
 
 There are several options for utilising the Flatpickr library!
 
-#### Option 1 - NPM
+### Option 1 - NPM
 Install flatpickr
 ```terminal
 npm i flatpickr --save
@@ -58,7 +58,7 @@ Ensure that the publishFlatpickrJS and publishFlatpickrCSS are both set to false
         'publishFlatpickrCSS' => false,
 ```
 
-#### Option 2 - Including in the Views
+### Option 2 - Including in the Views
 Ensure that the publishFlatpickrJS and publishFlatpickrCSS are both set to true in the config file.
 ```php
         // Set to true if you need to include the Flatpickr JS
@@ -67,7 +67,7 @@ Ensure that the publishFlatpickrJS and publishFlatpickrCSS are both set to true 
         'publishFlatpickrCSS' => true,
 ```
 
-#### Option 3 - Including in your template
+### Option 3 - Including in your template
 Ensure that the publishFlatpickrJS and publishFlatpickrCSS are both set to false in the config file.
 ```php
         // Set to true if you need to include the Flatpickr JS
