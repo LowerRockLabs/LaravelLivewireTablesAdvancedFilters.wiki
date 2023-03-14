@@ -2,6 +2,7 @@ Flatpickr Filter with a configurable Minimum/Maximum value, provides two values 
 ![Date Range Filter](https://github.com/LowerRockLabs/LaravelLivewireTablesAdvancedFilters/blob/develop/docs/images/DateRange-Single.png)
 ![Date Range Filter](https://github.com/LowerRockLabs/LaravelLivewireTablesAdvancedFilters/blob/develop/docs/images/DateRange-RangeSelected.png)
 
+# Usage
 Include the class after your namespace declaration
 ```php
 use LowerRockLabs\LaravelLivewireTablesAdvancedFilters\DateRangeFilter;
