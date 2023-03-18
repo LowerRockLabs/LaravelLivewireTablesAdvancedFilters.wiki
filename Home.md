@@ -1,7 +1,7 @@
-
-# LaravelLivewireTablesAdvancedFilters
+# Laravel Livewire Tables Advanced Filters
 Advanced filters for Rappasoft Laravel Livewire Tables v2.0 and above
 
+Offering the following filters:
 * Numeric Range Filter
 * Date Range Filter
 * Date Picker Filter
