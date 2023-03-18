@@ -78,7 +78,8 @@ The below can either be set in the configuration file, or specified per-filter b
 This uses AlpineJS.  There are no other dependencies.
 
 # Examples
-In this example we are displaying a drop-down of countries, with a flag icon next to each one.
+In this example we are displaying a drop-down of countries, with a flag icon next to each one.  This will produce something like this:
+![image](https://user-images.githubusercontent.com/104938042/226101148-35e9c61d-f302-4824-9b2a-6ac491fe8765.png)
 
 The flagIcons package is used for this, in combination with a database table containing a unique ID, the name of the country, and the unique country code.  There is an assumption that there is a country_id field in the table you're working with.
 
@@ -117,5 +118,3 @@ Finally setup the filter
                 }),
 ```
 
-This will produce something like this:
-![image](https://user-images.githubusercontent.com/104938042/226101148-35e9c61d-f302-4824-9b2a-6ac491fe8765.png)
