@@ -23,7 +23,7 @@ In the filters() function in your data table component:
             ->map(function ($tag) {
                 $tagValue['id'] = $tag->id;
                 $tagValue['name'] = $tag->name;
-
+                $tagValue['htmlName'] = "<strong>" . $tag->name . "</strong>"
                 return $tagValue;
             })->keyBy('id')->toArray()
         )
@@ -31,6 +31,12 @@ In the filters() function in your data table component:
         $builder->whereHas('tags', fn ($query) => $query->whereIn('tags.id', $values));
     }),
 ```
+
+You can also pass an "htmlName" value within the array, this requires you to pass an HTML string to be displayed, to do so, you should set
+```php
+->config(['displayHtmlName' => true])
+```
+
 To use the standard approach for the PopOver for Currently Selected Items, you should add a public array to your Data Component for storing the compiled selected items.  This offers the best end-user experience.
 
 If you would prefer to utilise an on-the-fly Alpine lookup for the name, then you should set *popoverMethod* in the configuration to lookup
@@ -42,6 +48,7 @@ The below can either be set in the configuration file, or specified per-filter b
 ```php
 'smartSelect' => [
     'popoverMethod' => 'standard',  // Should be set to either standard or lookup
+    'displayIdEnabled' => 'false', // Whether to display the ID in brackets or not
     'iconStyling' => [
         'add' => [
             'classes' => '',        // Base classes for the "add" icon
