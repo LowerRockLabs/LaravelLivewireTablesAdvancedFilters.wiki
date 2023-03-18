@@ -1,4 +1,11 @@
-Filter with a configurable Minimum/Maximum value, provides two values to the filter() function
+Filter with a configurable Minimum/Maximum value, provides two values to the filter() function.
+
+All colours are customisable via the config.
+
+| Light Theme Examples | Dark Theme Examples |
+|--|--|
+| ![Number Range Filter](https://github.com/LowerRockLabs/LaravelLivewireTablesAdvancedFilters/blob/develop/docs/images/NumberRangeFilter-Light.png)  | ![Number Range Filter](https://github.com/LowerRockLabs/LaravelLivewireTablesAdvancedFilters/blob/develop/docs/images/NumberRangeFilter.png) |
+
 
 # Usage
 Include the class after your namespace declaration and standard Rappasoft filters
@@ -19,12 +26,6 @@ NumberRangeFilter::make('Age')
                ->where('age', '<=', $numberRange['max']);
     }),
 ```
-
-# Dependencies
-This depends on custom CSS, which can be included in your component by using one of three "numberRange.cssInclude" configuration options below.
-1. Included within the blade, by setting numberRange.cssInclude to "inline" in the config file.
-2. Included from a minified file, this requires publishing the CSS files, and setting numberRange.cssInclude to "include"
-3. Included as part of your webpack/bundle, by setting numberRange.cssInclude to "none"
 
 # Examples
 
@@ -57,6 +58,12 @@ NumberRangeFilter::make('Age')
 ```
 
 ![With Min/Max Range](https://github.com/LowerRockLabs/LaravelLivewireTablesAdvancedFilters/blob/develop/docs/images/numericRange/numericRange_MinMaxRange_Suffix.png)
+
+# Dependencies
+This depends on custom CSS, which can be included in your component by using one of three "numberRange.cssInclude" configuration options below.
+1. Included within the blade, by setting numberRange.cssInclude to "inline" in the config file.
+2. Included from a minified file, this requires publishing the CSS files, and setting numberRange.cssInclude to "include"
+3. Included as part of your webpack/bundle, by setting numberRange.cssInclude to "none"
 
 # Demo
 ![NumberRangeFilter](https://user-images.githubusercontent.com/104938042/224857761-c06580c9-9357-4b45-a230-b5b0d5724473.gif)
