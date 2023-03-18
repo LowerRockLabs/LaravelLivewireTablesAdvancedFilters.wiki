@@ -61,9 +61,27 @@ NumberRangeFilter::make('Age')
 
 # Dependencies
 This depends on custom CSS, which can be included in your component by using one of three "numberRange.cssInclude" configuration options below.
-1. Included within the blade, by setting numberRange.cssInclude to "inline" in the config file.
-2. Included from a minified file, this requires publishing the CSS files, and setting numberRange.cssInclude to "include"
-3. Included as part of your webpack/bundle, by setting numberRange.cssInclude to "none"
+
+## Option 1 - Included within the blade
+Config - set numberRange.cssInclude to "inline"
+
+## Option 2 - Included from a minified file
+This requires publishing the CSS files:
+
+```php
+php artisan vendor:publish livewiretablesadvancedfilters-css
+```
+
+Config - set numberRange.cssInclude to "include"
+
+## Option 3 - Included as part of your WebPack/Vite/Bundle
+Config - set numberRange.cssInclude to "none"
+
+Add the following to your app.js file.
+```js
+import '../../vendor/lowerrocklabs/laravel-livewire-tables-advanced-filters/resources/css/numberRange.min.css';
+```
+
 
 # Demo
 ![NumberRangeFilter](https://user-images.githubusercontent.com/104938042/224857761-c06580c9-9357-4b45-a230-b5b0d5724473.gif)
