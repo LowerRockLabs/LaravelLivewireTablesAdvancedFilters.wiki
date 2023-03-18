@@ -9,11 +9,11 @@ Offering the following filters:
 * Component Filter (Under Development)
 
 Demo Available Here:
-[http://tabledemo.lowerrocklabs.com/](http://tabledemo.lowerrocklabs.com/)
+[https://tabledemo.lowerrocklabs.com/](https://tabledemo.lowerrocklabs.com/)
 
 Package is currently under active development & testing, please use caution when using in a production environment.
-# Current Status
 
+# Current Support Status
 |        Filter     | Tailwind 3 | Tailwind 2 | Bootstrap 4 | Bootstrap 5 |
 | :--- | :---: | :---: | :---: | :---: |
 | Number Range      | &check;    | &check;    | &check;  | &check; |
