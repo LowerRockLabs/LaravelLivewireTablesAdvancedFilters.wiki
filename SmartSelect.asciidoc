@@ -79,7 +79,8 @@ This uses AlpineJS.  There are no other dependencies.
 
 # Examples
 In this example we are displaying a drop-down of countries, with a flag icon next to each one.  This will produce something like this:
-![image](https://user-images.githubusercontent.com/104938042/226101148-35e9c61d-f302-4824-9b2a-6ac491fe8765.png)
+
+![Screenshot Flag Dropdown](https://user-images.githubusercontent.com/104938042/226101199-cd7e9872-1dea-47c4-9635-598e330bc40f.png)
 
 The flagIcons package is used for this, in combination with a database table containing a unique ID, the name of the country, and the unique country code.  There is an assumption that there is a country_id field in the table you're working with.
 
