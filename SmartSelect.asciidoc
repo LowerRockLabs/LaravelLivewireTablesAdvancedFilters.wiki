@@ -76,3 +76,46 @@ The below can either be set in the configuration file, or specified per-filter b
 
 # Dependencies
 This uses AlpineJS.  There are no other dependencies.
+
+# Examples
+In this example we are displaying a drop-down of countries, with a flag icon next to each one.
+
+The flagIcons package is used for this, in combination with a database table containing a unique ID, the name of the country, and the unique country code.  There is an assumption that there is a country_id field in the table you're working with.
+
+First set a public array to store your options to avoid the need to pull them from the database each time.
+```php
+    public array $arrayOfCountries = [];
+```
+
+Next populate the array from your Configure() method.
+```php
+        if (empty($this->arrayOfCountries)) {
+            $this->arrayOfCountries = Country::select('id', 'name', 'code')
+                ->orderBy('name')
+                ->get()
+                ->map(function ($country) {
+                    $countryValue['id'] = $country->id;
+                    $countryValue['name'] = $country->name;
+                    $countryValue['htmlName'] = "<span><span class='fi fi-" . strtolower($country->code) . "'></span>" . $country->name . "</span>";
+
+                    return $countryValue;
+                })
+                ->keyBy('id')
+                ->toArray();
+        }
+```
+
+Finally setup the filter
+```php
+            SmartSelectFilter::make('Country', 'cuntry')
+                ->config(['displayHtmlName' => true])
+                ->options(
+                    $this->arrayOfCountries
+                )
+                ->filter(function (Builder $builder, array $values) {
+                    $builder->whereIn('country_id', $values);
+                }),
+```
+
+This will produce something like this:
+![image](https://user-images.githubusercontent.com/104938042/226101148-35e9c61d-f302-4824-9b2a-6ac491fe8765.png)
