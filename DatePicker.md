@@ -51,6 +51,7 @@ npm i flatpickr --save
 Import flatpickr into your project's app.js
 ```js
 import flatpickr from "flatpickr";
+import '../../node_modules/flatpickr/dist/flatpickr.min.css';
 ```
 
 Ensure that the publishFlatpickrJS and publishFlatpickrCSS are both set to false in the config file.
